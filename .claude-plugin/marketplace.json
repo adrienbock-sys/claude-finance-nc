@@ -1,0 +1,8 @@
+{
+  "name": "finance-nc",
+  "owner": { "name": "Caledon·IA" },
+  "metadata": { "description": "Contexte financier et fiscal de la Nouvelle-Calédonie pour Claude", "version": "1.0.0" },
+  "plugins": [
+    { "name": "finance-nc", "source": "./plugins/finance-nc", "description": "TGC, impôts DSF, paie CAFAT, clôture et XPF : le contexte local pour les métiers de la finance en Nouvelle-Calédonie." }
+  ]
+}

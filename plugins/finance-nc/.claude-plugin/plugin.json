@@ -1,0 +1,7 @@
+{
+  "name": "finance-nc",
+  "version": "1.0.0",
+  "description": "Contexte financier, fiscal et social de la Nouvelle-Calédonie (TGC, DSF, CAFAT, XPF) pour compléter les plug-ins Finance d'Anthropic.",
+  "author": { "name": "Caledon·IA" },
+  "license": "MIT"
+}
