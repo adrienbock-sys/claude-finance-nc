@@ -5,15 +5,22 @@ description: Calcul, contrôle et comptabilisation de la TGC (taxe générale su
 
 # TGC, taxe générale sur la consommation
 
-La TGC remplace la TVA en Nouvelle-Calédonie. **Taux à vérifier sur dsf.gouv.nc avant usage.**
+La TGC remplace la TVA en Nouvelle-Calédonie depuis le 1er octobre 2018 (articles LP 478 à LP 515-3 du code des impôts de NC ; arrêté n° 2025-1083/GNC du 9 juillet 2025).
 
-| Taux | Usage indicatif |
+Taux vérifiés sur dsf.gouv.nc le 28/11/2026 (page « La Taxe générale sur la consommation (TGC) ») :
+
+| Taux | Nom officiel |
 |---|---|
-| 22 % | taux spécifique (certains produits, ex. alcools, tabac) |
-| 11 % | **taux normal** (cas général des services et biens) |
-| 6 % | taux réduit |
-| 3 % | taux super réduit |
-| 0 % / exonéré | exportations, opérations exonérées listées par la loi |
+| 3 % | taux réduit |
+| 6 % | taux spécifique |
+| 11 % | **taux normal** (droit commun) |
+| 22 % | taux supérieur |
+
+Le taux applicable dépend du bien ou du service : vérifier la liste dans les notes de la DSF avant de facturer.
+
+Point d'attention (synthèse DSF du 1er juillet 2025) : la TGC sur les véhicules particuliers n'est plus déductible, quelle que soit leur valeur.
+
+Contact DSF TGC : 25 75 00 · dsf.tgc@gouv.nc
 
 ## Contrôles systématiques sur une facture
 1. HT × taux = TGC, arrondie à l'unité XPF ; HT + TGC = TTC.
